@@ -14,15 +14,16 @@ int main() {
     printf("I am %d years old.\n", myAge);
     printf("My favorite hobby is %s.\n", myHobby);
 
-    // Ask for user input
+
     printf("Enter your name: ");
     scanf("%99s", name);
 
     printf("Enter your age: ");
     scanf("%d", &age);
 
-    // Print greeting message
+      }
     printf("Hello, %s! You are %d years old.\n", name, age);
 
     return 0;
 }
+
